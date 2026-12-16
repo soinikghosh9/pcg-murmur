@@ -8,5 +8,8 @@ This product includes the PhysioNet Challenge 2022 scoring code
 PhysioNet/Computing in Cardiology Challenges, under the BSD 2-Clause License
 (third_party/evaluation-2022/LICENSE).
 
-The CirCor DigiScope dataset is not included; it is available from PhysioNet
-under the Open Data Commons Attribution License v1.0.
+The CirCor DigiScope recordings are not included; they are available from
+PhysioNet under the Open Data Commons Attribution License v1.0 (ODC-By).
+data/patients.csv and data/recordings.csv contain patient metadata and labels
+derived from CirCor DigiScope v1.0.3 (Oliveira et al., IEEE JBHI 2022,
+doi:10.1109/JBHI.2021.3137048), redistributed under ODC-By with this attribution.
