@@ -1,5 +1,7 @@
 # pcg-murmur
 
+![Graphical abstract: CirCor input, five questions under one protocol, patient-level evaluation](docs/graphical_abstract.png)
+
 Heart-sound (phonocardiogram, PCG) murmur detection on the public CirCor DigiScope dataset
 (PhysioNet / Computing in Cardiology Challenge 2022), scored with the unmodified official Challenge
 scorer under patient-level cross-validation. Five stages, all on the same folds and seeds:
@@ -13,8 +15,6 @@ scorer under patient-level cross-validation. Five stages, all on the same folds 
 
 Uses only the public CirCor data. Code: Apache License 2.0 (see `LICENSE` and `NOTICE`); the vendored
 official scorer keeps its BSD 2-Clause licence. Data: ODC-By 1.0 (not redistributed here).
-
-![Graphical abstract: CirCor input, five questions under one protocol, patient-level evaluation](docs/graphical_abstract.png)
 
 ## Results
 
