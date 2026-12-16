@@ -1,0 +1,44 @@
+{
+ "cpu": "AVX2",
+ "torch": "2.11.0+cu128",
+ "threads_1": {
+  "mel_1s_ms": [
+   0.11945000005653128,
+   0.1504100011516129
+  ],
+  "tcn_chunk_1s_ms": [
+   2.106350000758539,
+   2.1923199990851567
+  ],
+  "cnn_window_4s_ms": [
+   12.835349998567835,
+   13.021659999685653
+  ],
+  "tcn_total_per_s_audio_ms": 2.2258000008150702,
+  "cnn_total_per_s_audio_ms_hop1s": 12.954799998624367
+ },
+ "threads_4": {
+  "mel_1s_ms": [
+   0.18320000162930228,
+   0.19089999859716045
+  ],
+  "tcn_chunk_1s_ms": [
+   1.3072000019747065,
+   1.5378550015157086
+  ],
+  "cnn_window_4s_ms": [
+   3.2589000002190005,
+   4.37221500214946
+  ],
+  "tcn_total_per_s_audio_ms": 1.4904000036040088,
+  "cnn_total_per_s_audio_ms_hop1s": 3.442100001848303
+ },
+ "tcn_stream_equals_offline_maxabs": 5.960464477539062e-07,
+ "params": {
+  "tcn": 230019,
+  "cnn": 294483
+ },
+ "tcn_receptive_field_frames": 127,
+ "tcn_algorithmic_latency_ms": 35,
+ "cnn_algorithmic_latency_ms": 4000
+}

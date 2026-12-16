@@ -1,0 +1,26 @@
+data/raw/
+data/feat/
+runs/**/model.pt
+runs/**/*.npy
+runs/synth/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+runs/smoke*/
+runs/*.out
+runs/*.log
+runs/ALL_DONE
+paper/*.aux
+paper/*.log
+paper/*.bbl
+paper/*.blg
+paper/*.out
+paper/*.fls
+paper/*.fdb_latexmk
+paper/build.log
+
+# lean public release: manuscript, smoke tests, run artefacts and dev tools stay local
+paper/
+tools/
+smoke.py
+runs/

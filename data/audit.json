@@ -1,0 +1,97 @@
+{
+ "patients": 942,
+ "recordings": 3163,
+ "murmur": {
+  "Present": 179,
+  "Absent": 695,
+  "Unknown": 68
+ },
+ "outcome": {
+  "Abnormal": 456,
+  "Normal": 486
+ },
+ "campaign": {
+  "CC2015": 557,
+  "CC2014": 385
+ },
+ "rec_label": {
+  "Absent": 2508,
+  "Present": 499,
+  "Unknown": 156
+ },
+ "locations": {
+  "AV": 800,
+  "PV": 766,
+  "TV": 732,
+  "MV": 861,
+  "Phc": 4
+ },
+ "linked_groups": 70,
+ "linked_groups_split_across_folds": 0,
+ "identical_audio_across_patients": 0,
+ "split_sizes": {
+  "cv/0": 162,
+  "cv/1": 162,
+  "cv/2": 161,
+  "cv/3": 161,
+  "cv/4": 161,
+  "tune/-1": 135
+ },
+ "murmur_by_fold": {
+  "-1": {
+   "Unknown": 10,
+   "Absent": 99,
+   "Present": 26
+  },
+  "0": {
+   "Absent": 119,
+   "Present": 31,
+   "Unknown": 12
+  },
+  "1": {
+   "Present": 30,
+   "Unknown": 12,
+   "Absent": 120
+  },
+  "2": {
+   "Present": 30,
+   "Absent": 119,
+   "Unknown": 12
+  },
+  "3": {
+   "Absent": 119,
+   "Present": 31,
+   "Unknown": 11
+  },
+  "4": {
+   "Present": 31,
+   "Absent": 119,
+   "Unknown": 11
+  }
+ },
+ "duration_s_by_rec_label": {
+  "Absent": {
+   "mean": 22.92,
+   "50%": 21.55,
+   "min": 5.15,
+   "max": 58.75
+  },
+  "Present": {
+   "mean": 22.74,
+   "50%": 21.25,
+   "min": 6.38,
+   "max": 64.51
+  },
+  "Unknown": {
+   "mean": 22.4,
+   "50%": 21.07,
+   "min": 7.55,
+   "max": 43.89
+  }
+ },
+ "n_recs_by_murmur": {
+  "Absent": 3.44,
+  "Present": 3.44,
+  "Unknown": 2.29
+ }
+}

@@ -1,0 +1,12 @@
+pcg-murmur
+Copyright 2026 Soinik Ghosh
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product includes the PhysioNet Challenge 2022 scoring code
+(third_party/evaluation-2022, commit e5540fb), Copyright (c) 2022
+PhysioNet/Computing in Cardiology Challenges, under the BSD 2-Clause License
+(third_party/evaluation-2022/LICENSE).
+
+The CirCor DigiScope dataset is not included; it is available from PhysioNet
+under the Open Data Commons Attribution License v1.0.
