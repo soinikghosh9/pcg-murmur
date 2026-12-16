@@ -14,6 +14,8 @@ scorer under patient-level cross-validation. Five stages, all on the same folds 
 Uses only the public CirCor data. Code: Apache License 2.0 (see `LICENSE` and `NOTICE`); the vendored
 official scorer keeps its BSD 2-Clause licence. Data: ODC-By 1.0 (not redistributed here).
 
+![Graphical abstract: CirCor input, five questions under one protocol, patient-level evaluation](docs/graphical_abstract.png)
+
 ## Results
 
 Patient-level 5-fold cross-validation on the 807 CV patients of the public training set (135 tune patients never reported), 5 seeds, official Challenge scorer. Mean ± 95% t-interval over seeds; Δ is the paired difference from the CNN on the same patients and seeds, with the patient-level bootstrap CI (2,000 resamples). After Holm adjustment over the five audio-model comparisons, AST P = 0.100; nothing else differs from the baseline. These are cross-validation scores, not comparable with the Challenge leaderboard (hidden test set).
